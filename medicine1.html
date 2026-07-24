@@ -1,25 +1,60 @@
 <!DOCTYPE html>
 <html>
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Medicine Details</title>
+<style>
+body{
+font-family:Arial,sans-serif;
+background:#f2f2f2;
+padding:20px;
+}
+.card{
+max-width:500px;
+margin:auto;
+background:#fff;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+h1{
+color:#0b7dda;
+text-align:center;
+}
+p{
+font-size:18px;
+}
+button{
+width:100%;
+padding:12px;
+font-size:18px;
+background:#28a745;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+</style>
 </head>
 <body>
 
+<div class="card">
 <h1>Medicine Details</h1>
 
-<p><b>Medicine Name:</b> Paracetamol 500mg</p>
+<p><b>Medicine Name:</b> Paracetamol 500 mg</p>
+<p><b>Patient Name:</b> Sindhu</p>
+<p><b>Dosage:</b> 1 Tablet</p>
+<p><b>Time:</b> Morning 8:00 AM & Night 8:00 PM</p>
+<p><b>Duration:</b> 5 Days</p>
+<p><b>Doctor:</b> Dr. Kumar</p>
+<p><b>Hospital:</b> ABC Hospital</p>
 
-<p><b>Dosage:</b> 1 Tablet After Food</p>
-
-<p><b>Doctor Name:</b> Dr. Ramesh</p>
-
-<p><b>Expiry Date:</b> 12/2027</p>
-
-<p><b>Side Effects:</b> Dizziness</p>
-
-<button onclick="alert('Reminder Set Successfully')">
+<button onclick="alert('Reminder Set Successfully!')">
 Set Reminder
 </button>
+
+</div>
 
 </body>
 </html>
